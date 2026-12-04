@@ -36,7 +36,7 @@ import sys
 import time
 _PORT = int(os.environ.get("IC_CDP_PORT", "9222"))
 
-# 依赖已内联到 scripts/vendor/，deps 负责把它加入 sys.path
+# 依赖已内联到 collector/vendor/，deps 负责把它加入 sys.path
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import deps  # noqa: E402
 

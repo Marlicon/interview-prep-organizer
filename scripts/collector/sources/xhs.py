@@ -3,7 +3,7 @@
 
 实测结论（2026-09-03，Windows）
 -----------------------------
-1. 依赖已内联到 `scripts/vendor/`，**不再需要外部 xiaohongshu-skills 目录**。
+1. 依赖已内联到 `collector/vendor/`，**不再需要外部 xiaohongshu-skills 目录**。
    上游项目：https://github.com/xpzouying/xiaohongshu-skills
 2. **从子进程改为直接调库**：早期每个关键词都 `subprocess.run` 起一次
    `cli.py`、各自重连 CDP，实测 30 词耗时 21.5 分钟（约 43 秒/词）。

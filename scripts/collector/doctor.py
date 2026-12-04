@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """环境自检 —— 换设备后第一件事就跑这个。
 
-本 skill **自带全部依赖**（`scripts/vendor/`，约 145 KB），
+本 skill **自带全部依赖**（`collector/vendor/`，约 145 KB），
 不需要外部 skill 目录。只需要一个能跑 requests 的 Python。
 
 用法
