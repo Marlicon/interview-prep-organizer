@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 采集输出与登录态（不入库）
+output/
+面经调研/
+*.json.bak
+*.bak_javaagent
+.collect_state.json
+cookies.json
+.xhs/
+chrome-profile/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# 临时
+*.tmp
+*.log
+.test_*
